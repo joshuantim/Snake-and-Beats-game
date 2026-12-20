@@ -1,0 +1,68 @@
+/* ═══════════════════════════════════════════
+   HUD Styles
+   ═══════════════════════════════════════════ */
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: min(400px, 90vw);
+  padding: 0 4px;
+}
+
+.hud-item {
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
+  color: #0ff;
+}
+
+.hud-value {
+  color: #f0f;
+  text-shadow: 0 0 8px rgba(255, 0, 255, 0.6);
+}
+
+/* Footer */
+.hud-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: min(400px, 90vw);
+  padding: 0 4px;
+}
+
+.hud-footer-level {
+  font-size: 11px;
+  color: #556;
+}
+
+.bpm-display {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #888;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.bpm-display .bpm-val {
+  color: #f0f;
+  text-shadow: 0 0 6px rgba(255, 0, 255, 0.4);
+}
+
+.bpm-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #f0f;
+  box-shadow: 0 0 6px #f0f;
+  animation: bpmPulse 0.5s ease-in-out infinite;
+}
+
+@keyframes bpmPulse {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.2); }
+}

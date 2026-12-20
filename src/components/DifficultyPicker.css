@@ -1,0 +1,133 @@
+/* ═══════════════════════════════════════════
+   DifficultyPicker Styles
+   ═══════════════════════════════════════════ */
+
+.difficulty-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(5, 5, 16, 0.85);
+  z-index: 20;
+  gap: 16px;
+  padding: 20px;
+}
+
+/* Title group */
+.difficulty-title-group {
+  text-align: center;
+}
+
+.difficulty-title-cyan {
+  font-size: 28px;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+  color: #0ff;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+  margin: 0;
+  letter-spacing: 4px;
+}
+
+.difficulty-title-pink {
+  font-size: 28px;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+  color: #f0f;
+  text-shadow: 0 0 20px rgba(255, 0, 255, 0.8);
+  margin: 0;
+  letter-spacing: 4px;
+}
+
+.difficulty-divider {
+  height: 2px;
+  margin-top: 10px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #f0f 30%,
+    #0ff 70%,
+    transparent 100%
+  );
+}
+
+/* Label */
+.difficulty-label {
+  font-size: 13px;
+  font-family: 'Courier New', monospace;
+  color: #0ff;
+  text-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
+  letter-spacing: 2px;
+  margin: 8px 0 4px;
+}
+
+/* Button row */
+.difficulty-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.difficulty-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100px;
+  padding: 10px 0;
+  border: 1.5px solid var(--btn-color);
+  border-radius: 6px;
+  background: rgba(5, 5, 16, 0.9);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 0 8px var(--btn-glow);
+}
+
+.difficulty-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px var(--btn-glow);
+  border-width: 2.5px;
+}
+
+.difficulty-btn:active {
+  transform: scale(0.97);
+}
+
+.difficulty-btn-name {
+  font-size: 14px;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+  color: var(--btn-color);
+  text-shadow: 0 0 10px var(--btn-glow);
+  letter-spacing: 1px;
+}
+
+.difficulty-btn-key {
+  font-size: 9px;
+  font-family: 'Courier New', monospace;
+  color: var(--btn-color);
+  opacity: 0.5;
+}
+
+/* Hint */
+.difficulty-hint {
+  font-size: 11px;
+  font-family: 'Courier New', monospace;
+  color: #556;
+  letter-spacing: 1px;
+  animation: hintBlink 1.2s step-end infinite;
+}
+
+@keyframes hintBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .difficulty-btn { width: 80px; padding: 8px 0; }
+  .difficulty-btn-name { font-size: 12px; }
+  .difficulty-title-cyan,
+  .difficulty-title-pink { font-size: 22px; }
+  .difficulty-buttons { gap: 8px; }
+}
